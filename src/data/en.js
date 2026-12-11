@@ -20,7 +20,7 @@ const base = {
     tag: 'Where two rivers meet, the Mother blesses her devotees.',
     cta1: 'Festival', cta2: 'Visit the Temple',
     countdown: { label: 'Special Festival', note: 'Karthika Vilakku Mahotsavam' },
-    timingTitle: 'Daily Darshan', timing: '6:30 AM – 8:30 AM', timingNote: 'One pooja every day',
+    timingTitle: 'Daily Darshan', timing: '6:00 AM – 9:30 AM', timingNote: 'One pooja every day',
     welcomeTitle: 'A Peaceful Abode on the Hill',
     welcomeText: 'Sri Karthyayani Bhagavathy Temple stands on Valayakunnu near the confluence of the Chittoorpuzha and Kalpathipuzha rivers, the two major tributaries of the Bharathapuzha. For generations, the people of Palakkad have gathered here to seek the blessings of the Mother.',
     explore: 'Explore the Temple',
@@ -92,10 +92,10 @@ const base = {
   pooja: {
     title: 'Pooja and Vazhipadu', sub: 'Daily worship and offerings',
     timeTitle: 'Pooja Timings',
-    time: 'The temple is open from 6:30 AM to 8:30 AM. Pooja is performed only once a day. Special Thanthri Pooja is performed on the occasion of Karthika Vilakku.',
+    time: 'The temple is open only from 6:00 AM to 9:30 AM. It remains closed in the evening. Pooja is performed only once a day. Special Thanthri Pooja is performed on the occasion of Karthika Vilakku.',
     offerTitle: 'Offerings (Vazhipadukal)', offerSub: 'The main offerings at the temple are:',
     offers: [['Pushpanjali', 'Flower offering'], ['Neyvilakku', 'Ghee lamp offering'], ['Payasam', 'Sweet offering'], ['Chuttuvilakku', 'Lamp offering around the temple']],
-    open: 'Opens', close: 'Closes', openTime: '6:30 AM', closeTime: '8:30 AM',
+    open: 'Opens', close: 'Closes', openTime: '6:00 AM', closeTime: '9:30 AM',
   },
   fest: {
     title: 'Festivals and Events', sub: 'Karthika Vilakku Mahotsavam',

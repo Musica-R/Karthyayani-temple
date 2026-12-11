@@ -14,12 +14,12 @@ const links = [['/', 'home'], ['/about', 'about'], ['/architecture', 'architectu
 /* top bar text for each language (kept here in the layout page) */
 const topbarText = {
   en: {
-    timings: 'Temple Timings: 6:00 AM – 12:00 PM & 5:00 PM – 8:30 PM',
+    timings: 'Temple Timings: 6:00 AM – 9:30 AM (closed in the evening)',
     pooja: 'Daily Pooja',
     notes: 'Quick Notes: Special Pooja on Fridays',
   },
   ml: {
-    timings: 'ക്ഷേത്ര സമയം: രാവിലെ 6:00 – ഉച്ചയ്ക്ക് 12:00 & വൈകുന്നേരം 5:00 – രാത്രി 8:30',
+    timings: 'ക്ഷേത്ര സമയം: രാവിലെ 6:00 – 9:30 (വൈകുന്നേരം ക്ഷേത്രം അടച്ചിരിക്കും)',
     pooja: 'ദിവസേനയുള്ള പൂജ',
     notes: 'പ്രധാന അറിയിപ്പ്: വെള്ളിയാഴ്ചകളിൽ പ്രത്യേക പൂജ',
   },

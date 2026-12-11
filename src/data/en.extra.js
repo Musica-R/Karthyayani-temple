@@ -5,7 +5,7 @@ export default {
     points: [
       ['7th century', 'The temple dates back to the 7th century, as per available records.'],
       ['Two rivers', 'The Chittoorpuzha and Kalpathipuzha meet near the hill.'],
-      ['Once a day', 'Pooja every morning, from 6:30 to 8:30 AM.'],
+      ['Once a day', 'Pooja every morning, from 6:00 to 9:30 AM.'],
       ['Every Vrischikam', 'Karthika Vilakku is the main festival of the temple.'],
     ],
     whyTitle: 'Why Devotees Come',
@@ -20,7 +20,7 @@ export default {
     quote: 'Katyayani Mahamaye Mahayoginyadhishwari',
     quoteMean: 'O Katyayani, great Maya, great yogini and supreme Goddess, we bow to you.',
     visitTitle: 'Plan Your Visit',
-    visitText: 'The temple is on Mundur Road in Parali, Palakkad. It is open from 6:30 to 8:30 AM every day, and parking is available inside the premises.',
+    visitText: 'The temple is on Mundur Road in Parali, Palakkad. It is open only from 6:00 to 9:30 AM every day and is closed in the evening, and parking is available inside the premises.',
   },
   about: {
     whyTitle: 'A Hill Between Two Rivers',
@@ -42,7 +42,7 @@ export default {
     glance: [
       ['Deity', 'Sri Karthyayani Bhagavathy'],
       ['Place', 'Valayakunnu, Parali, Palakkad'],
-      ['Daily pooja', '6:30 – 8:30 AM, once a day'],
+      ['Daily pooja', '6:00 – 9:30 AM, once a day'],
       ['Main festival', 'Karthika Vilakku, in Vrischikam'],
       ['Ownership', 'Parali Tharavad Tharavattukar'],
       ['Administration', 'The local temple committee'],
@@ -55,7 +55,7 @@ export default {
       ['Tradition', 'The people of this land have followed their customs and rituals here for generations.'],
     ],
     ctaTitle: 'Plan Your Visit',
-    ctaText: 'The temple is open every morning from 6:30 to 8:30 AM. See the offerings, or find your way to the hill.',
+    ctaText: 'The temple is open only in the morning, from 6:00 to 9:30 AM. It is closed in the evening. See the offerings, or find your way to the hill.',
     ctaPooja: 'Pooja & Vazhipadu', ctaContact: 'How to reach',
     trustTitle: 'About the Trust',
     trustText: 'Sandeepani Sadhanalaya Charitable & Welfare Trust is dedicated to promoting spiritual values, Vedic traditions, and Sanatana Dharma through various educational and cultural activities.',
@@ -112,12 +112,12 @@ export default {
     ],
     meaningTitle: 'The Prayer and Its Meaning',
     ctaTitle: 'Offer Your Prayers',
-    ctaText: 'Make your vazhipadu during the temple hours, from 6:30 to 8:30 AM every day.',
+    ctaText: 'Make your vazhipadu during the temple hours, from 6:00 to 9:30 AM every day.',
     ctaPooja: 'Pooja & Vazhipadu', ctaContact: 'How to reach',
   },
   pooja: {
     dayTitle: 'A Day at the Temple',
-    day: [['6:30 AM', 'The temple opens for darshan'], ['Morning', 'The daily pooja is performed'], ['8:30 AM', 'The temple closes']],
+    day: [['6:00 AM', 'The temple opens for darshan'], ['Morning', 'The daily pooja is performed'], ['9:30 AM', 'The temple closes'], ['Evening', 'The temple remains closed']],
     guideTitle: 'Devotee Guidance',
     guide: [
       'Bathe and wear clean, simple, traditional clothes.',
@@ -144,6 +144,8 @@ export default {
     cap2: 'A Kathakali artist in prayer (representative photo)',
   },
   gallery: {
+    melName: 'Melshanthi Deepesh Sharma',
+    galleryAlt: 'Karthika Vilakku festival photo',
     caps: [
       'Temple front view with the sanctum and lamp pillars', 'The banyan tree and the old shrine (archive)', 'The shrine and its surroundings (archive)',
       'A Kerala temple tower (representative)', 'A temple beside still waters (representative)', 'A goddess statue by the water (representative)',
@@ -155,7 +157,7 @@ export default {
   contact: {
     faqTitle: 'Before You Travel',
     faq: [
-      ['When is the temple open?', 'Every day from 6:30 AM to 8:30 AM.'],
+      ['When is the temple open?', 'Every day from 6:00 AM to 9:30 AM only. The temple is closed in the evening.'],
       ['Can I park my vehicle?', 'Yes. Parking is available inside the temple premises.'],
       ['Which is the nearest railway station?', 'Parali.'],
       ['Which is the nearest airport?', 'Karipur.'],
@@ -170,7 +172,7 @@ export default {
     ctaTitle: 'Come and receive the Mother’s blessings',
     ctaText: 'Visit the temple any morning, or write to the temple committee.',
     timingsTitle: 'Temple Timings',
-    daily: 'Daily Darshan', dailyVal: '6:30 AM – 8:30 AM', poojaNote: 'One pooja every day',
+    daily: 'Daily Darshan', dailyVal: '6:00 AM – 9:30 AM', poojaNote: 'Closed in the evening',
     fest: 'Special Festival', festVal: 'Karthika Vilakku Mahotsavam',
     reachTitle: 'Reach Us', festPhones: 'Festival enquiries',
     call: 'Call', whatsapp: 'WhatsApp', directions: 'Get directions', top: 'Back to top',

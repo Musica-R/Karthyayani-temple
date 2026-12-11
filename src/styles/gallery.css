@@ -48,3 +48,49 @@
         column-count: 1;
     }
 }
+
+/* festival photo gallery */
+.fg-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.fg-item {
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    border-radius: 10px;
+    border: 2px solid var(--cardline);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, .18);
+}
+
+.fg-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform .5s;
+}
+
+.fg-item:hover img {
+    transform: scale(1.07);
+}
+
+@media (max-width: 1024px) {
+    .fg-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .fg-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: .6rem;
+    }
+}
+
+
+.fes-gallery .sec-title {
+    font-size: 2rem;
+}
