@@ -23,6 +23,20 @@ export default {
     visitText: 'The temple is on Mundur Road in Parali, Palakkad. It is open only from 6:00 to 9:30 AM every day and is closed in the evening, and parking is available inside the premises.',
   },
   about: {
+    melName: 'Melshanthi Deepesh Sharma',
+    melKicker: 'Our Temple Priest',
+    melRole: 'Melshanthi',
+    melAbout: [
+      'Melshanthi Deepesh Sharma performs the daily poojas for Sri Karthyayani Bhagavathy and prepares the sanctum for the devotees who come each morning.',
+      'He also leads the rituals on Karthika in Vrischikam, the main festival of the temple. The temple’s Tantric rituals are associated with the Panavoor Mana of Lakidi.',
+    ],
+    melFacts: [
+      ['Role', 'Melshanthi'],
+      ['Daily Darshan', '6:00 AM – 9:30 AM'],
+      ['Main Festival', 'Karthika, Vrischikam'],
+    ],
+    melPooja: 'Pooja & Vazhipadu',
+    melFest: 'Festivals',
     whyTitle: 'A Hill Between Two Rivers',
     why: [
       'Standing on Valayakunnu, the temple overlooks the land near where two rivers meet. Rivers, a green hill and an old banyan tree give the place a calm and gentle mood.',
@@ -144,7 +158,7 @@ export default {
     cap2: 'A Kathakali artist in prayer (representative photo)',
   },
   gallery: {
-    melName: 'Melshanthi Deepesh Sharma',
+    momentsTitle: 'Festival Moments',
     galleryAlt: 'Karthika Vilakku festival photo',
     caps: [
       'Temple front view with the sanctum and lamp pillars', 'The banyan tree and the old shrine (archive)', 'The shrine and its surroundings (archive)',

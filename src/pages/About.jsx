@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { FaLeaf, FaUsers, FaLandmark, FaPrayingHands, FaMapMarkerAlt, FaCheckCircle, FaExternalLinkAlt } from 'react-icons/fa';
+import { GiLotus } from 'react-icons/gi';
 import PageHero from '../components/PageHero.jsx';
 import Section, { Band, Title } from '../components/Section.jsx';
 import Img from '../components/Img.jsx';
@@ -11,6 +12,7 @@ import '../styles/about.css';
 import abouthero from "../assets/deepam.png";
 import about from "../assets/about2.png";
 import trustImg from "../assets/banner-8.png";
+import melImg from "../assets/fes12.jpeg";
 
 const MEAN_ICONS = [FaLeaf, FaUsers, FaLandmark];
 
@@ -31,6 +33,36 @@ export default function About() {
       </Band>
 
       <Section tone="dark" title={a.historyTitle} paras={a.history} image={about}  />
+
+      {/* temple priest: photo, name and a short introduction */}
+      <Band tone="light" className="mel-band">
+        <div className="mel-wrap">
+          <Reveal as="figure" className="mel-photo-wrap">
+            <div className="mel-photo">
+              <Img src={melImg} alt={x.melName} />
+            </div>
+            <span className="mel-badge"><GiLotus aria-hidden="true" /> {x.melRole}</span>
+          </Reveal>
+
+          <div className="mel-text">
+            <Reveal as="p" className="mel-kicker">{x.melKicker}</Reveal>
+            <Reveal as="h2" i={1} className="mel-name">{x.melName}</Reveal>
+            <Reveal i={1}><div className="divider left"><span /></div></Reveal>
+            {x.melAbout.map((p, n) => (
+              <Reveal as="p" key={n} i={n + 2} className="para mel-para">{p}</Reveal>
+            ))}
+            <div className="mel-facts">
+              {x.melFacts.map(([label, value], n) => (
+                <Reveal key={n} i={n} className="mel-fact"><span>{label}</span><b>{value}</b></Reveal>
+              ))}
+            </div>
+            <Reveal i={3} className="mel-cta">
+              <Link to="/pooja" className="btn"><FaPrayingHands aria-hidden="true" /> {x.melPooja}</Link>
+              <Link to="/festivals" className="btn ghost">{x.melFest}</Link>
+            </Reveal>
+          </div>
+        </div>
+      </Band>
 
       {/* temple at a glance */}
       <Band tone="cream">

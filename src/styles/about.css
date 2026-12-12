@@ -426,3 +426,160 @@ html[lang='ml'] .fact b {
     grid-template-columns: 1fr;
   }
 }
+
+/* Melshanthi introduction: photo + text */
+.mel-wrap {
+    display: grid;
+    grid-template-columns: minmax(280px, 400px) 1fr;
+    gap: 3.5rem;
+    align-items: center;
+}
+
+.mel-photo-wrap {
+    position: relative;
+    margin: 0;
+    padding: 0 0 1.4rem 1.4rem;
+}
+
+/* offset golden frame behind the photo */
+.mel-photo-wrap::before {
+    content: '';
+    position: absolute;
+    top: 1.4rem;
+    left: 0;
+    right: 1.4rem;
+    bottom: 0;
+    border: 2px solid var(--gold);
+    border-radius: 220px 220px 18px 18px;
+}
+
+.mel-photo {
+    position: relative;
+    aspect-ratio: 3 / 4;
+    overflow: hidden;
+    border-radius: 220px 220px 18px 18px;
+    border: 4px solid var(--card);
+    box-shadow: 0 18px 38px rgba(74, 16, 16, .3);
+}
+
+.mel-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
+}
+
+.mel-badge {
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    transform: translateX(-35%);
+    display: inline-flex;
+    align-items: center;
+    gap: .45rem;
+    padding: .5rem 1.2rem;
+    border-radius: 999px;
+    background: var(--kumkum);
+    color: #fff;
+    font-weight: 700;
+    letter-spacing: .04em;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, .25);
+    white-space: nowrap;
+}
+
+.mel-kicker {
+    margin: 0 0 .3rem;
+    color: var(--acc);
+    font-weight: 700;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+    font-size: .9rem;
+}
+
+.mel-name {
+    margin: 0;
+    color: var(--title);
+    font-size: clamp(1.9rem, 3.4vw, 2.8rem);
+    line-height: 1.2;
+}
+
+.mel-text .divider.left {
+    justify-content: flex-start;
+    margin: .9rem 0 1.2rem;
+}
+
+.mel-text .mel-para {
+    max-width: none;
+    margin: 0 0 1rem;
+    font-size: 1.12rem;
+    line-height: 1.75;
+}
+
+.mel-facts {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: .9rem;
+    margin: 1.6rem 0;
+}
+
+.mel-fact {
+    padding: .9rem 1rem;
+    border-radius: 12px;
+    background: var(--card);
+    border: 1px solid var(--cardline);
+    border-top: 3px solid var(--gold);
+    box-shadow: 0 6px 16px rgba(74, 16, 16, .1);
+}
+
+.mel-fact span {
+    display: block;
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--muted);
+}
+
+.mel-fact b {
+    display: block;
+    margin-top: .2rem;
+    color: var(--title);
+    font-size: 1.05rem;
+    line-height: 1.3;
+}
+
+.mel-cta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .8rem;
+}
+
+@media (max-width: 900px) {
+    .mel-wrap {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        justify-items: center;
+    }
+
+    .mel-photo-wrap {
+        width: min(340px, 90%);
+    }
+
+    .mel-text {
+        text-align: center;
+    }
+
+    .mel-text .divider.left {
+        justify-content: center;
+    }
+
+    .mel-cta {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 560px) {
+    .mel-facts {
+        grid-template-columns: 1fr;
+    }
+}

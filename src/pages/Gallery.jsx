@@ -14,12 +14,9 @@ import fes5 from "../assets/fes5.jpeg";
 import fes6 from "../assets/fes6.jpeg";
 import fes7 from "../assets/fes7.jpeg";
 import fes8 from "../assets/fes8.jpeg";
-import fes9 from "../assets/fes9.jpeg";
-import fes10 from "../assets/fes10.jpeg";
-import fes11 from "../assets/fes11.jpeg";
-import fes12 from "../assets/fes12.jpeg";
 
-const fesPhotos = [fes1, fes2, fes3, fes4, fes5, fes6, fes7, fes8, fes9, fes10, fes11, fes12];
+// Festival moments: the 8 festival photos
+const festMoments = [fes1, fes2, fes3, fes4, fes5, fes6, fes7, fes8];
 
 const ratios = ['r45', 'r11', 'r43', 'r34', 'r11', 'r43']; // varied heights give a masonry look
 
@@ -40,13 +37,14 @@ export default function Gallery() {
         </div>
         <Reveal as="p" className="credit">{t.x.credit}</Reveal>
       </Band>
-      {/* Melshanthi Deepesh Sharma: name and photos only */}
+
+      {/* Festival moments: the 8 festival photos */}
       <Band tone="light" className="fes-gallery">
-        <Title>{x.gallery.melName}</Title>
+        <Title>{x.gallery.momentsTitle}</Title>
         <div className="fg-grid">
-          {fesPhotos.map((src, n) => (
+          {festMoments.map((src, n) => (
             <Reveal key={n} i={n % 3} className="fg-item">
-              <Img src={src} alt={`${x.gallery.melName} ${n + 1}`} />
+              <Img src={src} alt={`${x.gallery.momentsTitle} ${n + 1}`} />
             </Reveal>
           ))}
         </div>
